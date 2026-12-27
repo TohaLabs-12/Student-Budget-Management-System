@@ -1,0 +1,12 @@
+# Compiled application and object files
+*.exe
+*.o
+
+# IDE and operating-system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Real user transaction data: do not publish private financial records
+data/*
+!data/.gitkeep
