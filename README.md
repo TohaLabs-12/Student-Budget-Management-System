@@ -14,6 +14,22 @@ A beginner-friendly Windows desktop application written in C using raylib for th
 
 Download and run the installer. No programming tools are required.
 
+## Application Screenshots
+
+| Dashboard | Monthly Budget |
+|:---------:|:--------------:|
+| ![Dashboard](screenshots/dashboard.jpeg) | ![Budget](screenshots/budget.jpeg) |
+
+| Add Income | Add Expense |
+|:----------:|:-----------:|
+| ![Income](screenshots/income.jpeg) | ![Expense](screenshots/expense.jpeg) |
+
+| Transaction History | 
+|:-------------------:|:----------------:|
+| ![Transactions](screenshots/transaction.jpeg) |
+
+---
+
 ## Features
 
 - Green-and-white dashboard with income, expenses and available balance.
