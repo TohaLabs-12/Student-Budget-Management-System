@@ -6,6 +6,14 @@ See [START-HERE.txt](START-HERE.txt) for packaging and testing. The installed bu
 
 A beginner-friendly Windows desktop application written in C using raylib for the Structured Programming Using C capstone project.
 
+## Download & Installation
+
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-28A745?style=for-the-badge)](https://github.com/TohaLabs-12/Student-Budget-Management-System/releases/download/v5.0.1-beta.1/StudentBudgetManagerSetup.exe)
+
+**Version 5.0.1 Beta | Windows 11 (64-bit) | 2.82 MB**
+
+Download and run the installer. No programming tools are required.
+
 ## Features
 
 - Green-and-white dashboard with income, expenses and available balance.
