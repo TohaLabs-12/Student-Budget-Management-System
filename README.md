@@ -1,3 +1,7 @@
+## Windows installer build
+
+See [START-HERE.txt](START-HERE.txt) for packaging and testing. The installed build uses a separate Windows profile folder for records. The instructions below describe the development build.
+
 # Student Budget Management System (V5)
 
 A beginner-friendly Windows desktop application written in C using raylib for the Structured Programming Using C capstone project.

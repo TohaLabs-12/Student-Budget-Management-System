@@ -10,3 +10,6 @@ Thumbs.db
 # Real user transaction data: do not publish private financial records
 data/*
 !data/.gitkeep
+
+/build/
+/dist/

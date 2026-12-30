@@ -197,8 +197,15 @@ static void drawResetDialog(AppData *app, int wasOpen)
     }
 }
 
+#ifdef DISTRIBUTION_BUILD
+int prepareUserStorage(void);
+#endif
+
 int main(void)
 {
+#ifdef DISTRIBUTION_BUILD
+    if (!prepareUserStorage()) return 1;
+#endif
     AppData app = {0};
     initializeApp(&app);
 

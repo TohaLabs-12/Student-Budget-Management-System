@@ -1,0 +1,33 @@
+BUILD THE WINDOWS INSTALLER
+This is a source and packaging kit for the project owner. Students only need the finished setup EXE.
+
+1. Extract the complete ZIP into a new folder. Keep your V5 project and records separate.
+2. Use Windows 11 x64 with your existing MSYS2 UCRT64 GCC, raylib and binutils.
+   Default tools folder: C:\msys64\ucrt64\bin
+   Install Inno Setup 7 (64-bit) from https://jrsoftware.org/isdl.php
+3. Double-click Build-Installer.bat. It uses Command Prompt and your local compiler.
+   The separate build.bat is for development only and still uses the project data folder.
+4. On success, open dist\StudentBudgetManagerSetup.exe. The package is unsigned.
+   Review the build output and any Windows warnings before installing.
+   If Windows policy prevents scripts from running, follow your device administrator's guidance.
+   For a custom installation set ISCC_PATH to the full ISCC.exe path and UCRT64_BIN to
+   the compiler bin directory. Previous builds are kept under build\previous-*.
+5. The default install path is %LOCALAPPDATA%\Programs\StudentBudgetManager.
+   The installer creates a Start menu entry and offers a desktop shortcut.
+   It keeps user records outside the program folder, even after uninstall.
+
+MOVING YOUR V5 RECORDS (optional)
+Launch the installed app once and close it. Use Windows + R to open
+%LOCALAPPDATA%\StudentBudgetManager\data
+Back up any existing files. Copy transactions.csv and budget.csv from your old V5 data folder.
+Do not overwrite newer records. Reopen the installed program and check All Time.
+Other users start with empty records. No SRS, personal CSVs or backup files are shipped.
+
+BEFORE SHARING
+Test on a separate Windows 11 x64 computer without GCC, MSYS2 or raylib installed.
+Install, launch from Start and the desktop, enter sample data, restart, and verify the totals.
+Check monthly and all-time filters, then test cancel, clear and reset on disposable data.
+Check the backup folders. Uninstall and reinstall to confirm records remain.
+Verify license notices for the exact runtime dependencies in build\package before distribution.
+Create a GitHub release only after testing. Attach the finished setup EXE, never the data folder.
+The app requires graphics hardware and drivers compatible with your installed raylib build.

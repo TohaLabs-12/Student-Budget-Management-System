@@ -1,0 +1,16 @@
+Student Budget Manager 5.0.1 for Windows 11 x64
+
+Launch from Start or the optional desktop shortcut. Each Windows account has its own records.
+Use YYYY-MM-DD for transaction dates and enter naira without currency signs or thousands separators.
+Reports opens on the current month. Select All Time to see older records.
+
+To find your records, press Windows + R and enter
+%LOCALAPPDATA%\StudentBudgetManager\data
+
+The CSV files and backup folders are plain text. Keep them private.
+Back up this folder while the application is closed. The two reset options affect all dates.
+To restore a backup, close the app, preserve your current files, then copy both CSV files
+from the chosen backup folder into the data folder. Restart the app.
+
+Uninstall from Windows Settings > Apps > Installed apps. Uninstalling leaves your
+records and backups in the data folder. A separate Windows account needs its own installation.
